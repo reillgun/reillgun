@@ -15,5 +15,5 @@ Currently, I am focused on learning programming fundamentals, building my first 
 
 ## 💬 Connect with me
 - **Telegram:** @reillgun
-- **Email:** fgshkggl@g,ail.com
+- **Email:** fgshkggl@gmail.com
 - **LinkedIn:** none.
