@@ -1,16 +1,19 @@
-## Hi there 👋
+# Hi there! I'm reillgun 👋
 
-<!--
-**reillgun/reillgun** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I am an aspiring Frontend.
+Currently, I am focused on learning programming fundamentals, building my first projects, and tracking my learning progress here.
 
-Here are some ideas to get you started:
+## 🚀 Tech Stack & Tools
+- **Languages:** HTML5, CSS3, JavaScript.
+- **Tools:** Git, GitHub, VS Code
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📈 My Learning Roadmap
+- [x] Set up and design my GitHub profile
+- [ ] Complete a foundational course on develop my first web-sites, landings.
+- [ ] Build my first standalone application / layout my first website
+- [ ] Master basic Git commands in the terminal
+
+## 💬 Connect with me
+- **Telegram:** @reillgun
+- **Email:** fgshkggl@g,ail.com
+- **LinkedIn:** none.
